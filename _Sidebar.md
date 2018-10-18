@@ -25,6 +25,9 @@
 	* [[ Publish Recordings | API-Publish-Recordings ]]
 	* [[ Delete Recordings | API-Delete-Recordings ]]
 
+* Samples
+	* [[ Full Usage Sample | Full-Usage-Sample ]]
+
 **External Links**
 
 * [BigBlueButton Home Page](https://bigbluebutton.org)
