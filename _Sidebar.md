@@ -10,10 +10,20 @@
 
 **API Calls**
 
-* [[ Administration | API-Administration ]]
+* Administration
 	* [[ Create | API-Create ]]
 	* [[ Join | API-Join ]]
 	* [[ End | API-End ]]
+	* [[ Get Default Config XML | API-Get-Default-Config-XML ]]
+	* [[ Set Config XML | API-Set-Config-XML ]]
+* Monitoring
+	* [[ Is Meeting Running | API-Is-Meeting-Running ]]
+	* [[ Get Meeting Info | API-Get-Meeting-Info ]]
+	* [[ Get Meetings | API-Get-Meetings ]]
+* Recording
+	* [[ Get Recordings | API-Get-Recordings ]]
+	* [[ Publish Recordings | API-Publish-Recordings ]]
+	* [[ Delete Recordings | API-Delete-Recordings ]]
 
 **External Links**
 
