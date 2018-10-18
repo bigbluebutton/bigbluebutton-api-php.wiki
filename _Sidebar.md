@@ -4,11 +4,9 @@
 * [[ Requirements ]]
 * [[ Installation ]]
 
-**Configurations**
+**Configuration**
 
-* [[ Logging ]]
-* [[ Caching ]]
-* [[ Curl Options ]]
+* [[ Environment Variables | Environment-Variables ]]
 
 **External Links**
 
